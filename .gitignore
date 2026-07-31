@@ -1,0 +1,39 @@
+# --- generated output (all of this gets recreated by the scripts) ---
+cache/
+plots/
+animations/
+explorer.html
+._*
+
+# --- data ---
+data/
+*.nc
+*.nc4
+*.npz
+*.npy
+*.zarr/
+*.mat
+*.xyz
+
+# --- figures / movies anywhere ---
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.mp4
+*.gif
+
+# --- python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
